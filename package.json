@@ -12,7 +12,7 @@
     "grpc": "^1.22.0",
     "grpc-web": "^1.0.5",
     "lodash": "^4.17.19",
-    "npm-check-updates": "^3.1.20",
+    "npm-check-updates": "^22.2.7",
     "protoc-gen-grpc-web": "^1.0.5"
   },
   "devDependencies": {
@@ -23,11 +23,11 @@
     "autoprefixer": "^9.4.10",
     "babel-loader": "^8.1.0",
     "css-loader": "^3.4.2",
-    "cssnano": "^4.1.10",
+    "cssnano": "^8.0.2",
     "file-loader": "^3.0.1",
     "grpc-tools": "^1.8.1",
     "mini-css-extract-plugin": "^0.5.0",
-    "postcss-loader": "^3.0.0",
+    "postcss-loader": "^8.2.1",
     "sass": "^1.17.2",
     "sass-loader": "^7.1.0",
     "style-loader": "^1.1.3",
